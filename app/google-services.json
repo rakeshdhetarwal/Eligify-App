@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "88910204886",
+    "project_id": "scheme-finder-2ed7c",
+    "storage_bucket": "scheme-finder-2ed7c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:88910204886:android:68a8ad2b212327b7539e77",
+        "android_client_info": {
+          "package_name": "com.example.schemefinder"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAOKbtDY3EDqnloMcU7lDkNfzU90itX-LE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
