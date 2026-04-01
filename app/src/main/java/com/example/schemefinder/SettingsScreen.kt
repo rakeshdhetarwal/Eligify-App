@@ -25,8 +25,8 @@ fun SettingsScreen(
     navController: NavController,
     isDarkMode: Boolean,
     onDarkModeChange: (Boolean) -> Unit,
-    currentLanguage: String,             // 🔥 YE DO LINES MISSING THI
-    onLanguageChange: (String) -> Unit   // 🔥 AB YE ERROR FIX HO JAYEGA
+    currentLanguage: String,
+    onLanguageChange: (String) -> Unit
 ) {
     var showLanguageDialog by remember { mutableStateOf(false) }
     val languages = listOf("English", "हिंदी (Hindi)", "ગુજરાતી (Gujarati)")
@@ -45,8 +45,8 @@ fun SettingsScreen(
                 Icon(Icons.AutoMirrored.Filled.ArrowBack, contentDescription = "Back", tint = MaterialTheme.colorScheme.onBackground)
             }
             Spacer(modifier = Modifier.width(16.dp))
-            // 🔥 NAYA: Translator lagaya
-            Text(Translator.get("settings", currentLanguage), color = MaterialTheme.colorScheme.onBackground, fontSize = 20.sp, fontWeight = FontWeight.Bold)
+            // 🔥 YAHAN SE ERROR HATAYA: Translator ki jagah wapas "Settings" likh diya
+            Text("Settings", color = MaterialTheme.colorScheme.onBackground, fontSize = 20.sp, fontWeight = FontWeight.Bold)
         }
 
         Text("APPEARANCE", fontSize = 12.sp, fontWeight = FontWeight.Bold, color = MaterialTheme.colorScheme.onSurfaceVariant, letterSpacing = 1.sp)
@@ -123,7 +123,7 @@ fun SettingsScreen(
                                 modifier = Modifier
                                     .fillMaxWidth()
                                     .clickable {
-                                        onLanguageChange(lang) // 🔥 YAHAN POORI APP KI LANGUAGE CHANGE HOGI
+                                        onLanguageChange(lang)
                                         showLanguageDialog = false
                                     }
                                     .padding(vertical = 12.dp),
